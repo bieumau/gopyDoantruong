@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hòm thư góp ý Đoàn trường THPT Quỳnh Lưu 4</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --pink-bg: #fff0f5; 
+            --pink-card: #ffffff; 
+            --pink-primary: #ff85a1; 
+            --pink-hover: #ff5c8d; 
+            --text-main: #4a4a4a; 
+            --text-label: #ff6090; 
+            --input-border: #ffd1dc; 
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--pink-bg);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 133, 161, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 133, 161, 0.1) 0%, transparent 20%);
+            display: flex;
+            flex-direction: column; /* Xếp các card theo chiều dọc */
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px 20px;
+            color: var(--text-main);
+        }
+
+        /* Khung chung cho cả 2 phần */
+        .card {
+            background: var(--pink-card);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 133, 161, 0.2);
+            width: 100%;
+            max-width: 600px;
+            box-shadow: 0 10px 25px rgba(255, 133, 161, 0.1);
+            margin-bottom: 25px; /* Khoảng cách giữa 2 phần */
+            text-align: center;
+        }
+
+        /* Phần 1: Giới thiệu */
+        .intro-card h1 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--pink-primary);
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .logo-img {
+            width: 120px;
+            height: 120px; 
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            box-shadow: 0 5px 15px rgba(255, 133, 161, 0.3);
+            margin-bottom: 20px;
+        }
+
+        .intro-text {
+            font-style: italic;
+            line-height: 1.6;
+            color: #666;
+            font-size: 1rem;
+            padding: 0 15px;
+            position: relative;
+        }
+
+        /* Phần 2: Hòm thư */
+        header h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--pink-primary);
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+        }
+
+        header p {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        /* CSS Form */
+        .form-group {
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            text-align: left; /* Để label canh lề trái */
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-label);
+        }
+
+        input, textarea, select {
+            background: #fff;
+            border: 2px solid var(--input-border);
+            border-radius: 10px;
+            padding: 12px 15px;
+            color: var(--text-main);
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--pink-primary);
+            box-shadow: 0 0 8px rgba(255, 133, 161, 0.2);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            padding: 5px 0;
+        }
+
+        .radio-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            color: var(--text-main);
+        }
+
+        #submitBtn {
+            width: 100%;
+            background: linear-gradient(135deg, #ff85a1, #ff5c8d);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        #submitBtn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 92, 141, 0.4);
+        }
+
+        .status {
+            display: none;
+            text-align: center;
+            padding: 12px;
+            background: #e7f9ee;
+            color: #2ecc71;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card intro-card">
+        <h1>ĐOÀN TRƯỜNG THPT QUỲNH LƯU 4</h1>
+        <img src="Doantruong.jpg" alt="Đoàn trường" class="logo-img">
+        <div class="intro-text">
+            "Mỗi ý kiến đóng góp của các bạn không chỉ là tiếng nói cá nhân, mà chính là <strong>động lực quý báu</strong> để chúng ta cùng nhau xây dựng một tập thể Đoàn kết nối, vững mạnh và phát triển hơn mỗi ngày."
+        </div>
+    </div>
+
+    <div class="card">
+        <header>
+            <h2>HÒM THƯ GÓP Ý</h2>
+            <p>Ý kiến của bạn giúp Đoàn trường hoàn thiện hơn 🌸</p>
+        </header>
+
+        <form id="feedbackForm">
+            <div class="form-group">
+                <label>Họ và tên (không bắt buộc)</label>
+                <input type="text" name="hoten" placeholder="Nhập tên của bạn...">
+            </div>
+
+            <div class="form-group">
+                <label>Lớp (tùy chọn)</label>
+                <input type="text" name="lop" placeholder="Ví dụ: 10A1...">
+            </div>
+
+            <div class="form-group">
+                <label>Lĩnh vực góp ý</label>
+                <select name="linhvuc" required>
+                    <option value="">-- Chọn lĩnh vực --</option>
+                    <option>Hoạt động Đoàn</option>
+                    <option>Học tập</option>
+                    <option>Cơ sở vật chất</option>
+                    <option>Kỷ luật - nề nếp</option>
+                    <option>Khác</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Nội dung góp ý</label>
+                <textarea name="noidung" rows="3" required placeholder="Nội dung chi tiết..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Đề xuất cải thiện</label>
+                <textarea name="dexuat" rows="2" placeholder="Ý tưởng của bạn..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Bạn có muốn nhận phản hồi không?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="phanhoi" value="Có" required> Có</label>
+                    <label><input type="radio" name="phanhoi" value="Không"> Không</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Thông tin liên hệ (Email/SĐT)</label>
+                <input type="text" name="lienhe" placeholder="Để Đoàn trường phản hồi cho bạn">
+            </div>
+
+            <button type="submit" id="submitBtn">GỬI GÓP Ý NGAY</button>
+            <div id="status" class="status">✔ Gửi thành công! Cảm ơn bạn.</div>
+        </form>
+    </div>
+
+    <script>
+        const scriptURL = "https://script.google.com/macros/s/AKfycbzAODkesKH4E9cllC5ml3-QbQeU9ACNz6wsk9KdMjq3CNTHuHBWGhzl3QUvw6M8uxae/exec";
+
+        document.getElementById("feedbackForm").addEventListener("submit", function(e){
+            e.preventDefault();
+            const btn = document.getElementById("submitBtn");
+            const status = document.getElementById("status");
+
+            btn.innerHTML = "ĐANG GỬI...";
+            btn.disabled = true;
+
+            fetch(scriptURL, {
+                method: "POST",
+                body: new FormData(this),
+                mode: "no-cors"
+            })
+            .then(() => {
+                status.style.display = "block";
+                this.reset();
+                btn.innerHTML = "GỬI GÓP Ý NGAY";
+                btn.disabled = false;
+                setTimeout(() => { status.style.display = "none"; }, 5000);
+            })
+            .catch(() => {
+                alert("Lỗi kết nối! Vui lòng thử lại.");
+                btn.innerHTML = "GỬI GÓP Ý NGAY";
+                btn.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
